@@ -1,0 +1,42 @@
+{
+  "size": [
+    720,
+    960
+  ],
+  "frames": 360,
+  "fps": 30,
+  "words": [
+    "TickTape"
+  ],
+  "name": "十二个月的宠物日记",
+  "slug": "nle-pet-months",
+  "qa": [
+    8,
+    68,
+    135,
+    197,
+    262,
+    345
+  ],
+  "slots": 12,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
